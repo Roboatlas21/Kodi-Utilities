@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "profile": "shared",
-  "revision": 20,
+  "revision": 21,
   "changes": [
     {
       "type": "kodi_setting",
@@ -86,6 +86,11 @@
       "type": "kodi_setting",
       "id": "locale.subtitlelanguage",
       "value": "English"
+    },
+    {
+      "type": "kodi_setting",
+      "id": "subtitles.opacity",
+      "value": 60
     },
     {
       "type": "advanced_setting",
